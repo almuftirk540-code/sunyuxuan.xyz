@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN" data-demo-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#070b12" />
+    <title>医商作战台｜医药 BD 智能体与情报 CRM 在线沙盒 · 孙宇轩</title>
+    <meta name="description" content="孙宇轩自研「医商作战台」桌面客户端在线交互沙盒（脱敏演示版）：集成每日医药情报作战台、产品矩阵作战板 CRM、同名语义消歧、AI 万能导入审校、双轨推进提醒与 DSH AI 副驾。" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://sunyuxuan.xyz/med-sales/" />
+    <link rel="alternate" type="text/plain" href="https://sunyuxuan.xyz/llms-full.txt" title="孙宇轩个人履历与产品案例全文" />
+    <link rel="stylesheet" href="./assets/workbench-ui.css?v=20261209" />
+  </head>
+  <body>
+    <div class="sandbox-bar" role="region" aria-label="在线交互沙盒导航栏">
+      <div class="sandbox-bar-left">
+        <a class="sandbox-back" href="../index.html">← 返回孙宇轩个人主页</a>
+        <span class="sandbox-badge"><span class="sandbox-dot" aria-hidden="true"></span>医商作战台 · 免安装在线交互沙盒（虚构信源演示 · 沙盒数据 · 零后端运行）</span>
+      </div>
+      <div class="sandbox-bar-right">
+        <button type="button" class="sandbox-btn" id="toggle-demo-theme">切换浅色</button>
+        <button type="button" class="sandbox-btn" id="reset-demo-state">重置演示</button>
+      </div>
+    </div>
+    <div id="root"></div>
+    <script>
+      (function () {
+        const root = document.documentElement;
+        const themeBtn = document.getElementById('toggle-demo-theme');
+        const resetBtn = document.getElementById('reset-demo-state');
+        if (themeBtn) {
+          themeBtn.addEventListener('click', function () {
+            const next = root.getAttribute('data-demo-theme') === 'dark' ? 'light' : 'dark';
+            root.setAttribute('data-demo-theme', next);
+            themeBtn.textContent = next === 'dark' ? '切换浅色' : '切换暗黑';
+          });
+        }
+        if (resetBtn) {
+          resetBtn.addEventListener('click', function () {
+            window.location.reload();
+          });
+        }
+      })();
+    </script>
+    <script src="./demo-api.js?v=20261209"></script>
+    <script type="module" src="./assets/workbench-ui.js?v=20261209"></script>
+  </body>
+</html>

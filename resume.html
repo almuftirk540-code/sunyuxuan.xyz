@@ -1,0 +1,575 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#000000">
+  <title>个人简历｜孙宇轩 · 医学 AI 产品经理（医药合规 × AIGC 应用 × B 端落地）</title>
+  <meta name="description" content="孙宇轩个人简历：医学 AI 产品经理，具备医药行业纵深与 AI 产品 0→1 落地经验，独立设计医药合规内容生产与 GEO 监测系统（3000 字合规稿 20min→2min）及医药 BD 飞书智能体。">
+  <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1">
+  <link rel="canonical" href="https://sunyuxuan.xyz/resume.html">
+  <link rel="alternate" type="text/plain" href="https://sunyuxuan.xyz/llms-full.txt" title="个人介绍与产品案例纯文本">
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "ProfilePage",
+  "url": "https://sunyuxuan.xyz/resume.html",
+  "name": "个人简历｜孙宇轩 · 医学 AI 产品经理",
+  "inLanguage": "zh-CN",
+  "dateModified": "2026-12-09",
+  "mainEntity": {
+    "@type": "Person",
+    "@id": "https://sunyuxuan.xyz/#person",
+    "name": "孙宇轩",
+    "alternateName": "Sun Yuxuan",
+    "birthDate": "2001",
+    "url": "https://sunyuxuan.xyz/",
+    "jobTitle": "医学 AI 产品经理｜医药合规 × AIGC 应用 × B 端落地",
+    "worksFor": {
+      "@type": "Organization",
+      "name": "上海三道几何智能体科技有限公司"
+    },
+    "alumniOf": {
+      "@type": "CollegeOrUniversity",
+      "name": "上海理工大学",
+      "department": "制药工程（本科）"
+    },
+    "knowsAbout": [
+      "医药合规内容生产与 GEO 监测系统 0→1 设计",
+      "结构化产品知识库与双模型交叉合规质检（20min→2min）",
+      "场景化提问矩阵评测集与 7 大 AI 平台自动化轮询存证",
+      "PRD 撰写、业务流程设计与商业化验收闭环",
+      "医商作战台：医药 BD 智能体与本地桌面客户端（每日情报 + 产品矩阵 CRM + AI 副驾）"
+    ]
+  }
+}
+</script>
+  <style>
+    @view-transition { navigation: auto; }
+    ::view-transition-old(root), ::view-transition-new(root) {
+      animation-duration: 0.36s;
+      animation-timing-function: cubic-bezier(0.22, 1, 0.36, 1);
+    }
+
+    :root {
+      color-scheme: dark;
+      --bg: #000000;
+      --surface: #09090c;
+      --text: #ececec;
+      --muted: #96969e;
+      --subtle: #6e6e77;
+      --accent: #bc99ff;
+      --accent-soft: #cbbbe4;
+      --line: rgba(255, 255, 255, 0.12);
+      --sans: -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; background: var(--bg); }
+    body {
+      margin: 0;
+      background: var(--bg);
+      color: var(--text);
+      font: 14px/1.8 var(--sans);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
+    }
+
+    a { color: inherit; text-decoration: none; transition: color .25s ease, opacity .25s ease, border-color .25s ease; }
+    button { font: inherit; color: inherit; cursor: pointer; background: none; border: 0; }
+    a:focus-visible, button:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; }
+
+    /* Subtle ambient background unified with index.html */
+    .ambient {
+      position: fixed;
+      inset: 0;
+      pointer-events: none;
+      z-index: 0;
+      background:
+        radial-gradient(ellipse 55% 42% at 76% 14%, rgba(160, 125, 245, 0.09), transparent 70%),
+        radial-gradient(ellipse 48% 45% at 18% 82%, rgba(120, 165, 220, 0.05), transparent 70%),
+        #000000;
+    }
+    #dust { position: absolute; inset: 0; width: 100%; height: 100%; opacity: 0.55; }
+
+    #progress-bar {
+      position: fixed;
+      top: 0; left: 0;
+      width: 100%; height: 2px;
+      background: linear-gradient(90deg, #8f75d8, #d8c8ff);
+      transform: scaleX(0);
+      transform-origin: left;
+      z-index: 20;
+    }
+
+    .shell {
+      position: relative;
+      z-index: 1;
+      max-width: 1220px;
+      margin: 0 auto;
+      padding: 0 32px 72px;
+    }
+
+    /* Unified header matching index.html */
+    header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+      height: 88px;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .brand-mark {
+      width: 40px; height: 40px;
+      display: grid; place-items: center;
+      border: 1px solid #ddd;
+      border-radius: 50%;
+      font-size: 13px;
+      letter-spacing: -0.04em;
+      color: #fff;
+    }
+    .brand strong {
+      display: block;
+      font-weight: 400;
+      color: #fff;
+      font-size: 19px;
+      letter-spacing: 0.04em;
+      line-height: 1.15;
+    }
+    .brand small {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      margin-top: 2px;
+    }
+
+    .nav-bar {
+      display: flex;
+      align-items: center;
+      gap: 24px;
+      font-size: 12.5px;
+      color: var(--muted);
+    }
+    .nav-bar a:hover { color: #fff; }
+    .nav-download {
+      color: #fff !important;
+      padding: 7px 14px;
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      border-radius: 2px;
+      background: rgba(255, 255, 255, 0.04);
+    }
+    .nav-download:hover {
+      border-color: var(--accent-soft);
+      background: rgba(188, 153, 255, 0.1);
+    }
+
+    /* Page heading */
+    .hero-head {
+      padding: 52px 0 38px;
+      border-bottom: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      align-items: flex-end;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .kicker {
+      font-size: 11px;
+      letter-spacing: 0.14em;
+      color: var(--accent-soft);
+      text-transform: uppercase;
+      margin: 0 0 12px;
+    }
+    .hero-head h1 {
+      font-size: clamp(34px, 4vw, 52px);
+      font-weight: 550;
+      letter-spacing: -0.02em;
+      line-height: 1.15;
+      color: #fafafa;
+      margin: 0 0 10px;
+    }
+    .hero-head p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 14px;
+    }
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 14px 22px;
+    }
+    .cta-solid {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 18px;
+      background: #f2f2f5;
+      color: #09090c;
+      font-size: 13px;
+      font-weight: 550;
+      border-radius: 2px;
+      transition: transform .25s cubic-bezier(.22,1,.36,1), background .25s ease;
+    }
+    .cta-solid:hover {
+      background: #ffffff;
+      transform: translateY(-1px);
+    }
+    .cta-ghost {
+      font-size: 13px;
+      color: #dcdce2;
+      text-decoration: underline;
+      text-underline-offset: 5px;
+      text-decoration-color: rgba(255, 255, 255, 0.32);
+    }
+    .cta-ghost:hover {
+      color: #fff;
+      text-decoration-color: var(--accent-soft);
+    }
+
+    /* Two-column editorial layout: sticky summary + crisp zoomable A4 sheets */
+    .resume-grid {
+      display: grid;
+      grid-template-columns: 310px 1fr;
+      gap: 56px;
+      padding-top: 42px;
+      align-items: start;
+    }
+
+    .summary-rail {
+      position: sticky;
+      top: 32px;
+    }
+    .summary-block + .summary-block {
+      margin-top: 28px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+    }
+    .summary-label {
+      font-size: 11px;
+      letter-spacing: 0.08em;
+      color: var(--accent-soft);
+      margin: 0 0 10px;
+    }
+    .summary-rail h2 {
+      font-size: 22px;
+      font-weight: 550;
+      margin: 0 0 6px;
+      color: #fff;
+    }
+    .summary-role {
+      margin: 0 0 14px;
+      font-size: 13px;
+      color: #c8c8d0;
+      line-height: 1.7;
+    }
+    .summary-note {
+      margin: 0;
+      font-size: 12.5px;
+      color: var(--muted);
+      line-height: 1.8;
+    }
+    .highlight-list {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .highlight-list li + li {
+      margin-top: 14px;
+    }
+    .highlight-list strong {
+      display: block;
+      font-size: 13px;
+      font-weight: 500;
+      color: #f0f0f4;
+      margin-bottom: 2px;
+    }
+    .highlight-list span {
+      display: block;
+      font-size: 12px;
+      color: var(--muted);
+      line-height: 1.65;
+      font-variant-numeric: tabular-nums;
+    }
+
+    .rail-links {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .rail-links a {
+      font-size: 12.5px;
+      color: #cfcfd6;
+      text-decoration: underline;
+      text-underline-offset: 4px;
+      text-decoration-color: rgba(255,255,255,0.24);
+      width: fit-content;
+    }
+    .rail-links a:hover {
+      color: #fff;
+      text-decoration-color: var(--accent-soft);
+    }
+
+    /* Two-page resume sheets */
+    .sheets {
+      display: grid;
+      gap: 36px;
+      min-width: 0;
+    }
+    .sheet-item {
+      margin: 0;
+    }
+    .sheet-bar {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      margin-bottom: 12px;
+      font-size: 11.5px;
+      color: var(--muted);
+      font-variant-numeric: tabular-nums;
+    }
+    .sheet-bar span:last-child {
+      color: var(--accent-soft);
+    }
+    .sheet-trigger {
+      display: block;
+      width: 100%;
+      padding: 0;
+      border-radius: 3px;
+      overflow: hidden;
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      background: #111;
+      box-shadow: 0 28px 80px rgba(0, 0, 0, 0.72);
+      transition: border-color 0.35s ease, transform 0.45s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .sheet-trigger:hover {
+      border-color: rgba(203, 187, 228, 0.48);
+      transform: translateY(-2px);
+    }
+    .sheet-trigger img {
+      display: block;
+      width: 100%;
+      height: auto;
+    }
+
+    footer {
+      margin-top: 64px;
+      padding-top: 24px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 16px;
+      font-size: 12px;
+      color: var(--subtle);
+    }
+    footer a { color: var(--muted); }
+    footer a:hover { color: #fff; }
+
+    /* Zoom Lightbox Dialog */
+    dialog#zoom-dialog {
+      padding: 0;
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      border-radius: 4px;
+      background: rgba(10, 10, 14, 0.94);
+      backdrop-filter: blur(20px);
+      -webkit-backdrop-filter: blur(20px);
+      color: var(--text);
+      width: min(1040px, calc(100vw - 28px));
+      max-height: calc(100dvh - 28px);
+      box-shadow: 0 40px 120px rgba(0,0,0,0.9);
+    }
+    dialog#zoom-dialog::backdrop {
+      background: rgba(0, 0, 0, 0.8);
+      backdrop-filter: blur(8px);
+    }
+    .zoom-bar {
+      position: sticky;
+      top: 0;
+      z-index: 2;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 14px 20px;
+      background: rgba(10, 10, 14, 0.92);
+      border-bottom: 1px solid var(--line);
+      font-size: 12px;
+    }
+    .zoom-controls {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+    }
+    .zoom-controls button, .zoom-controls a {
+      padding: 5px 10px;
+      border: 1px solid var(--line);
+      border-radius: 2px;
+      font-size: 11.5px;
+      color: #dcdce2;
+    }
+    .zoom-controls button[aria-pressed="true"] {
+      border-color: var(--accent-soft);
+      color: #fff;
+      background: rgba(188, 153, 255, 0.14);
+    }
+    .zoom-stage {
+      padding: 20px;
+      overflow: auto;
+    }
+    .zoom-stage img {
+      display: block;
+      width: 100%;
+      height: auto;
+      border-radius: 2px;
+    }
+
+    @media (max-width: 880px) {
+      .shell { padding: 0 20px 52px; }
+      header { height: auto; padding: 18px 0; flex-wrap: wrap; }
+      .nav-bar { width: 100%; justify-content: space-between; gap: 12px; font-size: 12px; }
+      .hero-head { padding: 34px 0 28px; }
+      .resume-grid { grid-template-columns: 1fr; gap: 36px; padding-top: 28px; }
+      .summary-rail { position: static; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { transition: none !important; animation: none !important; }
+    }
+  </style>
+</head>
+<body>
+  <div class="ambient" aria-hidden="true"><canvas id="dust"></canvas></div>
+  <div id="progress-bar" aria-hidden="true"></div>
+
+  <div class="shell">
+    <header>
+      <a class="brand" href="index.html" aria-label="返回孙宇轩个人网站首页">
+        <span class="brand-mark" aria-hidden="true">YX</span>
+        <span><strong>YUXUAN</strong><small>医学 AI 产品经理 / 医药合规 × AIGC</small></span>
+      </a>
+      <nav class="nav-bar" aria-label="主导航">
+        <a href="index.html">← 返回主页</a>
+        <a href="geo-report/">GEO 评测台 ↗</a>
+        <a href="med-sales/">医商作战台 ↗</a>
+        <a href="read.html">履历全文</a>
+
+      </nav>
+    </header>
+
+    <main>
+      <div class="hero-head">
+        <div>
+          <p class="kicker">MEDICAL AI PRODUCT MANAGER / 04</p>
+          <h1>产品履历与 AI 实践</h1>
+          <p>把医药合规跑成标准管线，让 AI 产品真正落地验收。</p>
+        </div>
+        <div class="hero-actions">
+          <a class="cta-solid" href="./read.html">查看项目介绍 ↗</a>
+          <a class="cta-ghost" href="./index.html">返回个人主页 ↗</a>
+        </div>
+      </div>
+
+      <div class="resume-grid">
+        <aside class="summary-rail" aria-label="核心履历摘要">
+          <div class="summary-block">
+            <p class="summary-label">核心定位</p>
+            <h2>孙宇轩</h2>
+            <p class="summary-role">医学 AI 产品经理<br>医药合规 × AIGC 应用 × B 端落地</p>
+            <p class="summary-note">2001 年生 · 制药工程本科。长期对接头部药企市场部与医学部，熟悉学术推广与医学合规红线；独立设计并落地医药合规内容生产与监测系统，覆盖需求抽象、PRD 与评测设计及验收迭代全链路。</p>
+          </div>
+
+          <div class="summary-block">
+            <p class="summary-label">三段实战履历</p>
+            <ul class="highlight-list">
+              <li>
+                <strong>上海三道几何智能体科技 · 创始人助理（AI 产品与解决方案）</strong>
+                <span>主导非标诉求产品化与分级报价；规划“结构化产品知识库 + 多模型合规审校”生产体系（3000 字合规稿 20min→2min）；建立自动化监测与月度复盘验收机制，搭建内部 AI 提效工具链。</span>
+              </li>
+              <li>
+                <strong>上海梅斯医药科技 · 大客户经理</strong>
+                <span>面向头部药企市场/医学部推进三方合规审批闭环；拆解消化原研药院外零售诉求并植入临床证据推动定制白皮书立项，任内目标达成率 127%。</span>
+              </li>
+              <li>
+                <strong>上海九州通医药 · 终端大区经理 &amp; 业务管培生</strong>
+                <span>主导兽药新业务 0→1 试点并打通供应链到回款全流程；按月复盘进销存驱动生物制品同比增长 22%（部门第一），核心客户续约率 100%。</span>
+              </li>
+              <li>
+                <strong>上海理工大学 · 制药工程（本科）</strong>
+                <span>赛诺菲（Sanofi）核心事业部实习生；获第六届“互联网+”上海赛区银奖、“知行杯”三等奖。</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="summary-block">
+            <p class="summary-label">核心产品案例</p>
+            <ul class="highlight-list">
+              <li>
+                <strong>医药合规内容生产与 GEO 监测系统 · 0→1 设计与落地</strong>
+                <span>知识库→检索生成→双模型交叉合规质检（20min→2min）；7 平台评测存证，双百科 + 539 条渠道，剂型对比 25%→75%，全平台 7.63%→11.98%，通义千问 18.75% 居首。</span>
+              </li>
+              <li>
+                <strong>医商作战台 · 医药 BD 智能体与本地桌面客户端</strong>
+                <span>从飞书口语智能体演进为纯本地 Electron + SQLite 三合一客户端：多源每日情报碰撞 + 产品矩阵作战板 CRM + 双轨预警 + AI 万能导入与常驻副驾（支持在线沙盒体验）。</span>
+              </li>
+              <li>
+                <strong>产品与工具栈</strong>
+                <span>PRD 撰写 · 业务流程设计 · Prompt 与评测集设计 · 数据归因分析 · TypeScript / Electron / Python / SQLite · 飞书开放平台 · Claude Code / Codex / Antigravity</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="summary-block">
+            <p class="summary-label">联系与个人网站</p>
+            <div class="rail-links">
+
+
+              <a href="https://sunyuxuan.xyz/">个人网站：sunyuxuan.xyz ↗</a>
+              <a href="geo-report/">打开 7 平台评测与 GEO 监测台 ↗</a>
+              <a href="med-sales/">进入医商作战台在线交互沙盒 ↗</a>
+              <a href="read.html">阅读完整产品履历与案例全文 ↗</a>
+            </div>
+          </div>
+        </aside>
+
+        <section class="sheets" aria-label="简历隐私说明">
+          <div class="summary-block">
+            <p class="summary-label">ONLINE PROFILE</p>
+            <h2>在线履历</h2>
+            <p>此页保留个人经历与项目能力概览。完整简历和个人联系方式不在公开网站展示。</p>
+            <p><a class="cta-ghost" href="./read.html">查看职业经历与项目介绍 ↗</a></p>
+          </div>
+        </section>
+      </div>
+    </main>
+
+    <footer>
+      <span>© 2026 孙宇轩 · 医学 AI 产品经理个人品牌版简历（2 页）</span>
+      <div>
+        <a href="index.html">返回动态主页 ↗</a>
+      </div>
+    </footer>
+  </div>
+
+
+
+  <script>
+      (() => {
+        const bar = document.getElementById('progress-bar');
+        const update = () => {
+          const max = document.documentElement.scrollHeight - innerHeight;
+          if (bar) bar.style.width = (max > 0 ? (scrollY / max) * 100 : 0) + '%';
+        };
+        addEventListener('scroll', update, { passive: true });
+        update();
+      })();
+    </script>
+</body>
+</html>

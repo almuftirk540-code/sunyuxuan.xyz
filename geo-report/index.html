@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="dark" />
+    <meta name="referrer" content="no-referrer" />
+    <title>GEO 分析工作台｜纯虚构演示</title>
+    <meta name="description" content="GEO 分析工作台功能演示，所有项目、品牌、问答、来源和指标均为虚构。" />
+    <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+    <link rel="canonical" href="https://sunyuxuan.xyz/geo-report/" />
+    <link rel="alternate" type="text/plain" href="https://sunyuxuan.xyz/llms-full.txt" title="孙宇轩个人履历与项目实践全文" />
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./styles/workspace.css?v=20261127p" />
+    <link rel="stylesheet" href="./styles/print-report.css?v=20261127p" />
+    <script type="importmap">
+      {
+        "imports": {
+          "./src/charts.mjs": "./src/charts.mjs?v=20261127p",
+          "./src/report-export.mjs": "./src/report-export.mjs?v=20261127p",
+          "./src/views/methodology.mjs": "./src/views/methodology.mjs?v=20261127p",
+          "./vendor/report-model.mjs": "./vendor/report-model.mjs?v=20261127p"
+        }
+      }
+    </script>
+    <script type="module" src="./src/app.mjs?v=20261127p"></script>
+  </head>
+  <body>
+    <a class="skip" href="#content">跳至分析内容</a>
+    <aside>
+      <header class="identity">
+        <svg viewBox="0 0 40 40" aria-hidden="true">
+          <rect x="1.5" y="1.5" width="37" height="37" fill="none" stroke="currentColor" stroke-opacity=".35" />
+          <path d="M8 27h6l4-10 5 14 4-9h5" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="square" />
+          <rect x="30" y="6" width="4" height="4" fill="currentColor" />
+        </svg>
+        <div><b>GEO/WORKSPACE</b><small>从回答，追溯到依据</small></div>
+      </header>
+      <nav aria-label="分析栏目"></nav>
+      <div class="side-foot"><a class="back-portfolio" href="../index.html">← 返回孙宇轩个人主页</a><div id="snapshot-date"></div></div>
+    </aside>
+    <main>
+      <div class="demo-disclaimer" role="note"><strong>纯虚构演示数据</strong>：项目、品牌、问题、回答、来源和指标均为独立构造，不涉及真实客户或平台采集。</div>
+      <header class="page-head">
+        <div>
+          <div id="project" class="eyebrow"></div>
+          <h1>分析工作台</h1>
+        </div>
+        <div class="head-actions"><a class="outline back-top" href="../index.html">← 个人主页</a><button id="export" class="outline" aria-haspopup="dialog" aria-controls="report-export">↓ 导出当前报告</button></div>
+      </header>
+      <dialog id="report-export" aria-labelledby="export-title">
+        <h2 id="export-title">当前报告预览与导出</h2>
+        <div class="report-tools">
+          <button data-export="print">打印 / 另存为 PDF</button>
+          <button data-export="html">下载单文件 HTML</button>
+          <button data-export="csv">下载 CSV 明细包</button>
+          <button data-export="json">下载筛选快照 JSON</button>
+          <button data-export="close">收起预览</button>
+        </div>
+        <p role="status"></p>
+        <iframe title="A4 报告预览"></iframe>
+      </dialog>
+      <section id="controls" aria-label="全局筛选"></section>
+      <section id="content" tabindex="-1" aria-label="分析内容"><p role="status">正在载入分析快照…</p></section>
+    </main>
+    <dialog id="drawer" aria-labelledby="drawer-title">
+      <header>
+        <h2 id="drawer-title"></h2>
+        <button id="close" aria-label="关闭存证抽屉">×</button>
+      </header>
+      <section id="drawer-body"></section>
+    </dialog>
+    <div id="tooltip" role="tooltip" hidden></div>
+  </body>
+</html>
